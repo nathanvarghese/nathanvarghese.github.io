@@ -31,7 +31,7 @@ My name is Nathan, and I am passionate about building robots that have real-worl
 
 I have a strong foundation across core domains such as sensor fusion, computer vision, and optimization. Through a broad range of [projects](/projects/), I have also acquired experience in data science, team leadership, CAD, GD&T and manufacturing. This breadth allows me to combine analytical rigor with practical engineering and execution.
 
-In my free time I like to play guitar, bake, and run. Do connect with me on LinkedIn and give my music a listen on by going to [my music](/my_music/) page!
+In my free time I like to play guitar, bake, and run. Do connect with me on LinkedIn and give my music a listen, by going to [my music](/my_music/) page!
 
 <!-- > :india: x :us:
 
