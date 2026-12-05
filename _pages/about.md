@@ -27,11 +27,11 @@ announcements:
 
 #### Hi 👋  
 
-My name is Nathan, and I am passionate about building intelligent robotic systems that connect theory with real-world impact. I earned my master’s degree specializing in Robotics from the University of Colorado Boulder.
+My name is Nathan, and I am passionate about building robots that have real-world impact. I earned my master’s degree specializing in Robotics from the University of Colorado Boulder.
 
-At CU I developed a strong foundation across core domains such as localization and mapping, computer vision, and optimization. Through a broad range of [projects](/projects/), I have also acquired experience in data science and applied software engineering. This combination allows me to approach problems with both analytical depth and practicality.
+I have a strong foundation across core domains such as sensor fusion, computer vision, and optimization. Through a broad range of [projects](/projects/), I have also acquired experience in data science, team leadership, CAD, GD&T and manufacturing. This breadth allows me to combine analytical rigor with practical engineering and execution.
 
-In my free time I like to play guitar, produce music, cook indian cuisine, run and bike (when its warm). Do give my music a listen on spotify, and youtube by going to [my music](/my_music/) page!
+In my free time I like to play guitar, bake, and run. Do connect with me on LinkedIn and give my music a listen on by going to [my music](/my_music/) page!
 
 <!-- > :india: x :us:
 
