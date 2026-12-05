@@ -38,9 +38,9 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_3.html";
-            },},{id: "projects-ros-development-kit",
-          title: 'ROS Development Kit',
-          description: "Robotics Software Engineering Intern @ Inspector Bots",
+            },},{id: "projects-robotic-development-kit",
+          title: 'Robotic Development Kit',
+          description: "Robotics Intern @ Inspector Bots",
           section: "Projects",handler: () => {
               window.location.href = "/projects/1_project.html";
             },},{id: "projects-aws-deepracer",
