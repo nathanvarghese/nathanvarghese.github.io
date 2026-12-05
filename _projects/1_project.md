@@ -37,6 +37,10 @@ The project initially aimed to develop a modular robotics development kit integr
     On the left, I'm running rviz inside a Dockerized ROS2. Right, a picture of the final development bot.
 </div>
 
+<br>
+
+The video shows a glimpse of my time spent at Inspectorbots.
+
 <iframe src="https://drive.google.com/file/d/1NpVp_tlz5JmHPtvVUERJ2rfQfLSD25UP/preview" width="100%" height="960"></iframe>
 <br>
 
